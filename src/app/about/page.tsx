@@ -53,7 +53,7 @@ export default function AboutPage() {
           change the last step when the air changes.
         </p>
         <p className="text-sm leading-7 text-foreground/80 md:col-span-6">
-          Written in Bangkok, by skin that still remembers a January. That
+          Created for skin that moves between climates. That
           sentence is the founder line. The brand is not limited to one country,
           and this site is not a shop. Nothing here is for sale.
         </p>
